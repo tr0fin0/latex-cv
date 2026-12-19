@@ -135,11 +135,22 @@
     % LinkedIn
     \quad \textbf{LinkedIn}: \underline{linkedin.com/in/guilherme-trofino/}%
     % phone
-    \quad \textbf{Phone}: +55 19 99925-0260%
+    \quad \textbf{Phone}: \phone%
 }
 
 \newcommand{\division}{
     \vspace{0mm}\noindent\textcolor{color_text}{\rule{\linewidth}{0.1mm}}\vspace{0mm}\\
+}
+
+\newcommand{\phone}{
+    % requires 'iflang'
+    \IfLanguageName{english}{+33 06 15 32 88 91}{
+        \IfLanguageName{french}{+33 06 15 32 88 91}{
+            \IfLanguageName{portuguese}{+55 19 99925-0260}{
+                not defined
+            }
+        }
+    }
 }
 
 \newcommand{\skills}{
